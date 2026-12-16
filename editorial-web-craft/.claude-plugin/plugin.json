@@ -6,8 +6,8 @@
     "name": "Fernando Kylas",
     "url": "https://github.com/fernandokylas"
   },
-  "homepage": "https://github.com/fernandokylas/editorial-web-craft",
-  "repository": "https://github.com/fernandokylas/editorial-web-craft",
+  "homepage": "https://github.com/fernandokylas/fkweb-dev/tree/main/editorial-web-craft",
+  "repository": "https://github.com/fernandokylas/fkweb-dev",
   "license": "MIT",
   "keywords": ["web-design", "frontend", "css", "typography", "editorial", "accessibility", "motion", "design-system", "skills"],
   "skills": "./skills/",
